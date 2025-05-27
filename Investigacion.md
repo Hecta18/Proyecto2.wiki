@@ -20,3 +20,18 @@ Los grafos permiten modelar relaciones complejas entre diferentes entidades, com
 Este algoritmo mide la importancia de un nodo en un grafo basado en la cantidad y calidad de los enlaces entrantes. En el contexto de recomendaciones, un artículo que recibe enlaces de muchos otros artículos relevantes puede ser considerado más importante y, por lo tanto, más recomendable. En Neo4j, PageRank se puede implementar para clasificar artículos o productos según su relevancia, lo que permite a los sistemas de recomendación sugerir opciones más acertadas a los usuarios.
 ### Random Walks:
 Este método permite explorar el grafo de manera aleatoria, lo que puede ayudar a descubrir relaciones y patrones que no son evidentes a simple vista. A través de caminatas aleatorias, se pueden identificar conexiones inesperadas entre nodos, lo que puede enriquecer las recomendaciones. En Neo4j, los Random Walks pueden ser utilizados para generar recomendaciones personalizadas basadas en el comportamiento de navegación de los usuarios y sus interacciones previas.
+
+## Ejemplos de aplicaciones existentes
+Las aplicaciones de entrega de comida como Uber Eats y Rappi utilizan sistemas de recomendación avanzados para personalizar la experiencia del usuario y aumentar las ventas. Aquí hay un resumen de cómo funcionan estos sistemas:
+### Análisis del Historial de Pedidos:
+Estas aplicaciones analizan el historial de pedidos de los usuarios para identificar patrones y preferencias. Por ejemplo, si un usuario frecuentemente pide comida italiana, el sistema puede priorizar las recomendaciones de restaurantes italianos.
+### Preferencias del Usuario:
+Los sistemas también consideran las preferencias explícitas que los usuarios pueden establecer, como dietas (vegetariana, vegana, sin gluten) o tipos de cocina que prefieren. Esto permite que las recomendaciones sean más relevantes.
+### Comportamiento de Compra:
+Se analizan los comportamientos de compra, como el tiempo que un usuario pasa viendo ciertos restaurantes o platos, para ajustar las recomendaciones en tiempo real. Si un usuario muestra interés en un nuevo restaurante, este puede ser destacado en futuras sugerencias.
+### Recomendaciones Basadas en Colaboración:
+Utilizan técnicas de filtrado colaborativo, donde las preferencias de usuarios similares se utilizan para hacer recomendaciones. Si muchos usuarios que han pedido lo mismo que tú también han disfrutado de un determinado plato, este puede ser recomendado.
+### Ubicación y Contexto:
+La ubicación del usuario juega un papel crucial. Las aplicaciones pueden recomendar restaurantes que están más cerca o que son populares en la zona del usuario. Además, pueden ajustar las recomendaciones según la hora del día (por ejemplo, sugerir desayunos por la mañana y cenas por la noche).
+### Promociones y Ofertas:
+Las aplicaciones también pueden incluir promociones y ofertas especiales en sus recomendaciones, incentivando a los usuarios a probar nuevos restaurantes o platos.
